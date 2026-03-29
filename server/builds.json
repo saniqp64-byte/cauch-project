@@ -1,0 +1,13 @@
+{
+    "saniqp": {
+        "password": "111",
+        "configs": {
+            "pokoyo": "dfjsldkjfsdjkf;ljds",
+            "drun": "djjdjdkjldkjeljkdljfdjfl"
+        }
+    },
+    "pokoyo": {
+        "password": "111",
+        "configs": {}
+    }
+}
